@@ -15,6 +15,7 @@ import dk.kea.library.exception.WrongCredentialsException;
 import dk.kea.library.model.User;
 import dk.kea.library.repository.UserRepository;
 
+// this is an important note :)S
 @Service
 public class UserService {
 
